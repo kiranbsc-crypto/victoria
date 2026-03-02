@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin Panel – VitaTrack</title>
+  <link rel="stylesheet" href="../css/main.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Syne:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-logo">
+    <div class="logo-icon"><i class="fa-solid fa-leaf"></i></div>
+    <span class="logo-text">VitaTrack</span>
+  </div>
+  <nav class="sidebar-nav">
+    <a href="../index.html" class="nav-item"><i class="fa-solid fa-house-chimney"></i><span>Dashboard</span></a>
+    <a href="meal-log.html" class="nav-item"><i class="fa-solid fa-bowl-food"></i><span>Meal Log</span></a>
+    <a href="diet-plan.html" class="nav-item"><i class="fa-solid fa-clipboard-list"></i><span>Diet Plans</span></a>
+    <a href="workout.html" class="nav-item"><i class="fa-solid fa-dumbbell"></i><span>Workouts</span></a>
+    <a href="analytics.html" class="nav-item"><i class="fa-solid fa-chart-line"></i><span>Analytics</span></a>
+    <a href="water-sleep.html" class="nav-item"><i class="fa-solid fa-droplet"></i><span>Water & Sleep</span></a>
+    <a href="nutritionist.html" class="nav-item"><i class="fa-solid fa-user-doctor"></i><span>Nutritionist</span></a>
+    <a href="admin.html" class="nav-item active"><i class="fa-solid fa-shield-halved"></i><span>Admin Panel</span></a>
+    <a href="profile.html" class="nav-item"><i class="fa-solid fa-circle-user"></i><span>Profile</span></a>
+  </nav>
+  <div class="sidebar-footer">
+    <div class="user-mini"><div class="user-avatar-sm" style="background:linear-gradient(135deg,var(--danger),#f97316);">AD</div>
+    <div><div class="user-name-sm">Admin User</div><div class="user-role-sm">System Admin</div></div></div>
+    <button class="logout-btn"><i class="fa-solid fa-arrow-right-from-bracket"></i></button>
+  </div>
+</aside>
+
+<main class="main-content">
+  <header class="top-bar">
+    <button class="menu-toggle" id="menuToggle"><i class="fa-solid fa-bars"></i></button>
+    <div class="top-bar-left">
+      <h1 class="page-title">Admin Panel</h1>
+      <p class="page-sub">Platform management & oversight</p>
+    </div>
+    <div class="top-bar-right">
+      <button class="icon-btn"><i class="fa-solid fa-bell"></i><span class="badge">5</span></button>
+      <div class="user-avatar" style="background:linear-gradient(135deg,var(--danger),#f97316);">AD</div>
+    </div>
+  </header>
+
+  <!-- Admin Stats -->
+  <section class="stats-grid" style="grid-template-columns:repeat(4,1fr);margin-bottom:24px;">
+    <div class="stat-card green"><div class="stat-icon"><i class="fa-solid fa-users"></i></div><div class="stat-info"><span class="stat-val">12,847</span><span class="stat-name">Total Users</span></div><div class="stat-trend up"><i class="fa-solid fa-arrow-trend-up"></i> 8%</div></div>
+    <div class="stat-card blue"><div class="stat-icon"><i class="fa-solid fa-user-doctor"></i></div><div class="stat-info"><span class="stat-val">38</span><span class="stat-name">Nutritionists</span></div><div class="stat-trend up"><i class="fa-solid fa-arrow-trend-up"></i> 3</div></div>
+    <div class="stat-card orange"><div class="stat-icon"><i class="fa-solid fa-bowl-food"></i></div><div class="stat-info"><span class="stat-val">152K</span><span class="stat-name">Food Items</span></div></div>
+    <div class="stat-card purple"><div class="stat-icon"><i class="fa-solid fa-calendar-check"></i></div><div class="stat-info"><span class="stat-val">2,340</span><span class="stat-name">Active Plans</span></div></div>
+  </section>
+
+  <div class="two-col">
+    <!-- User Management -->
+    <div class="card">
+      <div class="card-header"><h3>User Management</h3>
+        <div style="display:flex;gap:8px;">
+          <input class="form-input" placeholder="Search users..." style="width:auto;padding:6px 12px;font-size:12px;"/>
+          <button class="btn-primary" style="padding:6px 12px;font-size:12px;"><i class="fa-solid fa-user-plus"></i> Add</button>
+        </div>
+      </div>
+      <table class="data-table">
+        <thead><tr><th>User</th><th>Role</th><th>Status</th><th>Joined</th><th>Actions</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><div style="font-weight:600;">John Doe</div><div style="font-size:11px;color:var(--text-muted);">john@email.com</div></td>
+            <td><span class="badge-pill badge-blue">User</span></td>
+            <td><span class="badge-pill badge-green">Active</span></td>
+            <td>Jan 15, 2026</td>
+            <td style="display:flex;gap:6px;padding-top:14px;">
+              <button class="btn-secondary" style="padding:3px 8px;font-size:11px;"><i class="fa-solid fa-eye"></i></button>
+              <button class="btn-secondary" style="padding:3px 8px;font-size:11px;"><i class="fa-solid fa-pencil"></i></button>
+              <button class="btn-secondary btn-danger" style="padding:3px 8px;font-size:11px;"><i class="fa-solid fa-ban"></i></button>
+            </td>
+          </tr>
+          <tr>
+            <td><div style="font-weight:600;">Dr. Sarah Kim</div><div style="font-size:11px;color:var(--text-muted);">sarah@vitatrack.com</div></td>
+            <td><span class="badge-pill badge-purple">Nutritionist</span></td>
+            <td><span class="badge-pill badge-green">Active</span></td>
+            <td>Dec 01, 2025</td>
+            <td style="display:flex;gap:6px;padding-top:14px;">
+              <button class="btn-secondary" style="padding:3px 8px;font-size:11px;"><i class="fa-solid fa-eye"></i></button>
+              <button class="btn-secondary" style="padding:3px 8px;font-size:11px;"><i class="fa-solid fa-pencil"></i></button>
+              <button class="btn-secondary btn-danger" style="padding:3px 8px;font-size:11px;"><i class="fa-solid fa-ban"></i></button>
+            </td>
+          </tr>
+          <tr>
+            <td><div style="font-weight:600;">Emma Watson</div><div style="font-size:11px;color:var(--text-muted);">emma@email.com</div></td>
+            <td><span class="badge-pill badge-blue">User</span></td>
+            <td><span class="badge-pill badge-orange">Inactive</span></td>
+            <td>Nov 20, 2025</td>
+            <td style="display:flex;gap:6px;padding-top:14px;">
+              <button class="btn-secondary" style="padding:3px 8px;font-size:11px;"><i class="fa-solid fa-eye"></i></button>
+              <button class="btn-secondary" style="padding:3px 8px;font-size:11px;"><i class="fa-solid fa-pencil"></i></button>
+              <button class="btn-secondary btn-danger" style="padding:3px 8px;font-size:11px;"><i class="fa-solid fa-ban"></i></button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- System Health -->
+    <div class="card">
+      <div class="card-header"><h3>System Health</h3><span class="badge-pill badge-green"><i class="fa-solid fa-circle"></i> All Systems Normal</span></div>
+      <div style="display:flex;flex-direction:column;gap:12px;">
+        <div>
+          <div style="display:flex;justify-content:space-between;margin-bottom:6px;font-size:13px;">
+            <span>Database (MySQL)</span><span style="color:var(--accent);">98% Uptime</span>
+          </div>
+          <div style="background:var(--surface2);border-radius:4px;height:6px;"><div style="width:98%;height:100%;background:var(--accent);border-radius:4px;"></div></div>
+        </div>
+        <div>
+          <div style="display:flex;justify-content:space-between;margin-bottom:6px;font-size:13px;">
+            <span>API Server</span><span style="color:var(--accent);">99.9% Uptime</span>
+          </div>
+          <div style="background:var(--surface2);border-radius:4px;height:6px;"><div style="width:99.9%;height:100%;background:var(--accent);border-radius:4px;"></div></div>
+        </div>
+        <div>
+          <div style="display:flex;justify-content:space-between;margin-bottom:6px;font-size:13px;">
+            <span>Storage</span><span style="color:var(--accent3);">73% Used</span>
+          </div>
+          <div style="background:var(--surface2);border-radius:4px;height:6px;"><div style="width:73%;height:100%;background:var(--accent3);border-radius:4px;"></div></div>
+        </div>
+        <div>
+          <div style="display:flex;justify-content:space-between;margin-bottom:6px;font-size:13px;">
+            <span>CPU Usage</span><span style="color:var(--accent2);">42%</span>
+          </div>
+          <div style="background:var(--surface2);border-radius:4px;height:6px;"><div style="width:42%;height:100%;background:var(--accent2);border-radius:4px;"></div></div>
+        </div>
+      </div>
+      <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--border);">
+        <div style="font-size:13px;font-weight:600;margin-bottom:10px;">Recent Activity</div>
+        <div style="font-size:12px;display:flex;flex-direction:column;gap:8px;">
+          <div style="display:flex;justify-content:space-between;"><span style="color:var(--text-muted);">New user registration</span><span>2 min ago</span></div>
+          <div style="display:flex;justify-content:space-between;"><span style="color:var(--text-muted);">Food DB updated (12 items)</span><span>15 min ago</span></div>
+          <div style="display:flex;justify-content:space-between;"><span style="color:var(--text-muted);">Consultation session ended</span><span>1 hr ago</span></div>
+          <div style="display:flex;justify-content:space-between;"><span style="color:var(--text-muted);">Backup completed</span><span>3 hr ago</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Food Database Management -->
+  <div class="card" style="margin-bottom:20px;">
+    <div class="card-header"><h3>Food Database Management</h3>
+      <div style="display:flex;gap:8px;">
+        <button class="btn-secondary" style="padding:6px 12px;font-size:12px;"><i class="fa-solid fa-upload"></i> Import CSV</button>
+        <button class="btn-primary" style="padding:6px 12px;font-size:12px;"><i class="fa-solid fa-plus"></i> Add Food</button>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:16px;">
+      <div class="form-group"><label class="form-label">Food Name</label><input class="form-input" placeholder="e.g. Brown Rice"/></div>
+      <div class="form-group"><label class="form-label">Category</label><select class="form-select"><option>Grains</option><option>Proteins</option><option>Vegetables</option><option>Fruits</option><option>Dairy</option></select></div>
+      <div class="form-group"><label class="form-label">Calories (per 100g)</label><input class="form-input" type="number" placeholder="216"/></div>
+    </div>
+    <table class="data-table">
+      <thead><tr><th>Food Item</th><th>Category</th><th>Kcal/100g</th><th>Protein</th><th>Carbs</th><th>Fats</th><th>Action</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Chicken Breast</strong></td><td>Proteins</td><td>165</td><td>31g</td><td>0g</td><td>3.6g</td><td style="display:flex;gap:6px;padding-top:14px;"><button class="btn-secondary" style="padding:3px 8px;font-size:11px;"><i class="fa-solid fa-pencil"></i></button><button class="btn-secondary btn-danger" style="padding:3px 8px;font-size:11px;"><i class="fa-solid fa-trash"></i></button></td></tr>
+        <tr><td><strong>Brown Rice</strong></td><td>Grains</td><td>216</td><td>4.5g</td><td>45g</td><td>1.8g</td><td style="display:flex;gap:6px;padding-top:14px;"><button class="btn-secondary" style="padding:3px 8px;font-size:11px;"><i class="fa-solid fa-pencil"></i></button><button class="btn-secondary btn-danger" style="padding:3px 8px;font-size:11px;"><i class="fa-solid fa-trash"></i></button></td></tr>
+        <tr><td><strong>Broccoli</strong></td><td>Vegetables</td><td>34</td><td>2.8g</td><td>7g</td><td>0.4g</td><td style="display:flex;gap:6px;padding-top:14px;"><button class="btn-secondary" style="padding:3px 8px;font-size:11px;"><i class="fa-solid fa-pencil"></i></button><button class="btn-secondary btn-danger" style="padding:3px 8px;font-size:11px;"><i class="fa-solid fa-trash"></i></button></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Security & Compliance -->
+  <div class="card">
+    <div class="card-header"><h3>Security & Compliance</h3><span class="badge-pill badge-green"><i class="fa-solid fa-shield-check"></i> HIPAA Compliant</span></div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;">
+      <div style="background:var(--surface2);border-radius:var(--radius-sm);padding:16px;text-align:center;">
+        <i class="fa-solid fa-lock" style="color:var(--accent);font-size:24px;margin-bottom:8px;display:block;"></i>
+        <div style="font-weight:600;font-size:14px;">SSL Encryption</div>
+        <div style="font-size:12px;color:var(--text-muted);margin-top:4px;">All data encrypted at rest & in transit</div>
+        <span class="badge-pill badge-green" style="margin-top:8px;display:inline-flex;">Active</span>
+      </div>
+      <div style="background:var(--surface2);border-radius:var(--radius-sm);padding:16px;text-align:center;">
+        <i class="fa-solid fa-key" style="color:var(--accent2);font-size:24px;margin-bottom:8px;display:block;"></i>
+        <div style="font-weight:600;font-size:14px;">JWT Authentication</div>
+        <div style="font-size:12px;color:var(--text-muted);margin-top:4px;">Secure token-based access control</div>
+        <span class="badge-pill badge-green" style="margin-top:8px;display:inline-flex;">Active</span>
+      </div>
+      <div style="background:var(--surface2);border-radius:var(--radius-sm);padding:16px;text-align:center;">
+        <i class="fa-solid fa-database" style="color:var(--accent3);font-size:24px;margin-bottom:8px;display:block;"></i>
+        <div style="font-weight:600;font-size:14px;">Daily Backups</div>
+        <div style="font-size:12px;color:var(--text-muted);margin-top:4px;">Automated MySQL backups every 24h</div>
+        <span class="badge-pill badge-green" style="margin-top:8px;display:inline-flex;">Active</span>
+      </div>
+    </div>
+  </div>
+</main>
+<script src="../js/main.js"></script>
+</body>
+</html>

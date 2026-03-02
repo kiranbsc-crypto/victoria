@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Profile – VitaTrack</title>
+  <link rel="stylesheet" href="../css/main.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Syne:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-logo">
+    <div class="logo-icon"><i class="fa-solid fa-leaf"></i></div>
+    <span class="logo-text">VitaTrack</span>
+  </div>
+  <nav class="sidebar-nav">
+    <a href="../index.html" class="nav-item"><i class="fa-solid fa-house-chimney"></i><span>Dashboard</span></a>
+    <a href="meal-log.html" class="nav-item"><i class="fa-solid fa-bowl-food"></i><span>Meal Log</span></a>
+    <a href="diet-plan.html" class="nav-item"><i class="fa-solid fa-clipboard-list"></i><span>Diet Plans</span></a>
+    <a href="workout.html" class="nav-item"><i class="fa-solid fa-dumbbell"></i><span>Workouts</span></a>
+    <a href="analytics.html" class="nav-item"><i class="fa-solid fa-chart-line"></i><span>Analytics</span></a>
+    <a href="water-sleep.html" class="nav-item"><i class="fa-solid fa-droplet"></i><span>Water & Sleep</span></a>
+    <a href="nutritionist.html" class="nav-item"><i class="fa-solid fa-user-doctor"></i><span>Nutritionist</span></a>
+    <a href="admin.html" class="nav-item"><i class="fa-solid fa-shield-halved"></i><span>Admin Panel</span></a>
+    <a href="profile.html" class="nav-item active"><i class="fa-solid fa-circle-user"></i><span>Profile</span></a>
+  </nav>
+  <div class="sidebar-footer">
+    <div class="user-mini"><div class="user-avatar-sm">JD</div>
+    <div><div class="user-name-sm">John Doe</div><div class="user-role-sm">Premium User</div></div></div>
+    <button class="logout-btn"><i class="fa-solid fa-arrow-right-from-bracket"></i></button>
+  </div>
+</aside>
+
+<main class="main-content">
+  <header class="top-bar">
+    <button class="menu-toggle" id="menuToggle"><i class="fa-solid fa-bars"></i></button>
+    <div class="top-bar-left">
+      <h1 class="page-title">My Profile</h1>
+      <p class="page-sub">Manage your account & health settings</p>
+    </div>
+    <div class="top-bar-right">
+      <div class="user-avatar">JD</div>
+    </div>
+  </header>
+
+  <!-- Profile Header -->
+  <div style="background:linear-gradient(135deg,#0d2b1f,#0a1f3a);border:1px solid var(--border);border-radius:var(--radius);padding:28px;margin-bottom:24px;display:flex;align-items:center;gap:24px;flex-wrap:wrap;">
+    <div style="width:90px;height:90px;background:linear-gradient(135deg,var(--accent2),var(--accent));border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Clash Display',sans-serif;font-size:32px;font-weight:700;color:white;flex-shrink:0;border:3px solid rgba(255,255,255,0.1);">JD</div>
+    <div style="flex:1;">
+      <div style="font-family:'Clash Display',sans-serif;font-size:26px;font-weight:700;">John Doe</div>
+      <div style="color:var(--text-muted);font-size:14px;margin-top:4px;">john.doe@email.com · Member since January 2026</div>
+      <div style="margin-top:10px;display:flex;flex-wrap:wrap;gap:8px;">
+        <span class="badge-pill badge-green"><i class="fa-solid fa-crown"></i> Premium Plan</span>
+        <span class="badge-pill badge-blue"><i class="fa-solid fa-fire"></i> 7-Day Streak</span>
+        <span class="badge-pill badge-orange"><i class="fa-solid fa-trophy"></i> 18 Workouts</span>
+      </div>
+    </div>
+    <button class="btn-secondary"><i class="fa-solid fa-camera"></i> Change Photo</button>
+  </div>
+
+  <div class="two-col">
+    <!-- Personal Info -->
+    <div class="card">
+      <div class="card-header"><h3>Personal Information</h3><button class="btn-secondary" style="padding:6px 12px;font-size:12px;" onclick="window.showToast && showToast('Profile updated!')"><i class="fa-solid fa-save"></i> Save</button></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+        <div class="form-group"><label class="form-label">First Name</label><input class="form-input" value="John"/></div>
+        <div class="form-group"><label class="form-label">Last Name</label><input class="form-input" value="Doe"/></div>
+        <div class="form-group"><label class="form-label">Email</label><input class="form-input" type="email" value="john.doe@email.com"/></div>
+        <div class="form-group"><label class="form-label">Phone</label><input class="form-input" value="+1 (555) 123-4567"/></div>
+        <div class="form-group"><label class="form-label">Date of Birth</label><input class="form-input" type="date" value="1990-06-15"/></div>
+        <div class="form-group"><label class="form-label">Gender</label><select class="form-select"><option>Male</option><option>Female</option><option>Other</option><option>Prefer not to say</option></select></div>
+      </div>
+    </div>
+
+    <!-- Health Info -->
+    <div class="card">
+      <div class="card-header"><h3>Health & Body Metrics</h3><button class="btn-secondary" style="padding:6px 12px;font-size:12px;" onclick="window.showToast && showToast('Health data updated!')"><i class="fa-solid fa-save"></i> Save</button></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+        <div class="form-group"><label class="form-label">Height (cm)</label><input class="form-input" type="number" value="178"/></div>
+        <div class="form-group"><label class="form-label">Current Weight (kg)</label><input class="form-input" type="number" value="74.2"/></div>
+        <div class="form-group"><label class="form-label">Target Weight (kg)</label><input class="form-input" type="number" value="70"/></div>
+        <div class="form-group"><label class="form-label">Activity Level</label><select class="form-select"><option>Sedentary</option><option>Lightly Active</option><option selected>Moderately Active</option><option>Very Active</option><option>Extremely Active</option></select></div>
+        <div class="form-group"><label class="form-label">Primary Goal</label><select class="form-select"><option selected>Weight Loss</option><option>Muscle Gain</option><option>Maintain Weight</option><option>Improve Fitness</option></select></div>
+        <div class="form-group"><label class="form-label">BMI (auto-calculated)</label><input class="form-input" value="23.4" readonly style="opacity:0.7;cursor:default;"/></div>
+      </div>
+      <!-- Quick BMI Calculator -->
+      <form id="bmiForm" style="margin-top:12px;padding-top:12px;border-top:1px solid var(--border);">
+        <div style="font-size:13px;font-weight:600;margin-bottom:10px;">BMI Calculator</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr auto;gap:10px;align-items:flex-end;">
+          <div class="form-group" style="margin:0;"><label class="form-label">Height (cm)</label><input class="form-input" id="bmiHeight" type="number" placeholder="178"/></div>
+          <div class="form-group" style="margin:0;"><label class="form-label">Weight (kg)</label><input class="form-input" id="bmiWeight" type="number" placeholder="74"/></div>
+          <button type="submit" class="btn-primary" style="padding:10px 16px;">Calculate</button>
+        </div>
+        <div id="bmiResult"></div>
+      </form>
+    </div>
+  </div>
+
+  <div class="two-col">
+    <!-- Dietary Preferences -->
+    <div class="card">
+      <div class="card-header"><h3>Dietary Preferences & Restrictions</h3></div>
+      <div class="form-group">
+        <label class="form-label">Diet Type</label>
+        <select class="form-select">
+          <option>No Restriction</option><option>Vegetarian</option><option>Vegan</option><option>Pescatarian</option><option>Keto</option><option>Paleo</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Allergies & Intolerances</label>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:6px;">
+          <label style="display:flex;align-items:center;gap:6px;cursor:pointer;font-size:13px;"><input type="checkbox" style="accent-color:var(--accent)"> Gluten</label>
+          <label style="display:flex;align-items:center;gap:6px;cursor:pointer;font-size:13px;"><input type="checkbox" style="accent-color:var(--accent)"> Lactose</label>
+          <label style="display:flex;align-items:center;gap:6px;cursor:pointer;font-size:13px;"><input type="checkbox" style="accent-color:var(--accent)" checked> Tree Nuts</label>
+          <label style="display:flex;align-items:center;gap:6px;cursor:pointer;font-size:13px;"><input type="checkbox" style="accent-color:var(--accent)"> Shellfish</label>
+          <label style="display:flex;align-items:center;gap:6px;cursor:pointer;font-size:13px;"><input type="checkbox" style="accent-color:var(--accent)"> Soy</label>
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Medical Conditions (for nutritionist)</label>
+        <textarea class="form-textarea" placeholder="e.g. Type 2 Diabetes, Hypertension...">No known conditions</textarea>
+      </div>
+      <button class="btn-primary" onclick="window.showToast && showToast('Preferences saved!')"><i class="fa-solid fa-save"></i> Save Preferences</button>
+    </div>
+
+    <!-- Notifications & Privacy -->
+    <div class="card">
+      <div class="card-header"><h3>Notifications & Privacy</h3></div>
+      <div style="display:flex;flex-direction:column;gap:12px;">
+        <div style="font-size:13px;font-weight:600;color:var(--text-muted);margin-bottom:4px;">PUSH NOTIFICATIONS</div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:10px;background:var(--surface2);border-radius:var(--radius-sm);">
+          <div><i class="fa-solid fa-bowl-food" style="color:var(--accent3);margin-right:8px;"></i><span style="font-size:13px;">Meal reminders</span></div>
+          <label style="position:relative;width:40px;height:22px;cursor:pointer;">
+            <input type="checkbox" checked style="opacity:0;width:0;height:0;">
+            <div style="position:absolute;inset:0;background:var(--accent);border-radius:11px;"></div>
+            <div style="position:absolute;top:3px;left:21px;width:16px;height:16px;background:white;border-radius:50%;transition:left 0.2s;"></div>
+          </label>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:10px;background:var(--surface2);border-radius:var(--radius-sm);">
+          <div><i class="fa-solid fa-droplet" style="color:var(--accent2);margin-right:8px;"></i><span style="font-size:13px;">Water reminders</span></div>
+          <label style="position:relative;width:40px;height:22px;cursor:pointer;">
+            <input type="checkbox" checked style="opacity:0;width:0;height:0;">
+            <div style="position:absolute;inset:0;background:var(--accent);border-radius:11px;"></div>
+            <div style="position:absolute;top:3px;left:21px;width:16px;height:16px;background:white;border-radius:50%;"></div>
+          </label>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:10px;background:var(--surface2);border-radius:var(--radius-sm);">
+          <div><i class="fa-solid fa-user-doctor" style="color:var(--accent4);margin-right:8px;"></i><span style="font-size:13px;">Nutritionist messages</span></div>
+          <label style="position:relative;width:40px;height:22px;cursor:pointer;">
+            <input type="checkbox" checked style="opacity:0;width:0;height:0;">
+            <div style="position:absolute;inset:0;background:var(--accent);border-radius:11px;"></div>
+            <div style="position:absolute;top:3px;left:21px;width:16px;height:16px;background:white;border-radius:50%;"></div>
+          </label>
+        </div>
+        <div style="font-size:13px;font-weight:600;color:var(--text-muted);margin-top:8px;margin-bottom:4px;">ACCOUNT</div>
+        <button class="btn-secondary" style="justify-content:flex-start;gap:10px;"><i class="fa-solid fa-lock" style="color:var(--accent2);"></i> Change Password</button>
+        <button class="btn-secondary" style="justify-content:flex-start;gap:10px;"><i class="fa-solid fa-download" style="color:var(--accent);"></i> Export My Data</button>
+        <button class="btn-secondary btn-danger" style="justify-content:flex-start;gap:10px;"><i class="fa-solid fa-trash"></i> Delete Account</button>
+      </div>
+    </div>
+  </div>
+</main>
+<script src="../js/main.js"></script>
+</body>
+</html>
